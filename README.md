@@ -42,13 +42,25 @@ Raspberry Pi 3 B+ connected to USB arcade buttons or a USB keyboard.
 Install dependencies:
 
 ```bash
-python -m pip install -r requirements.txt
+python3 -m pip install -r requirements.txt
+```
+
+On Windows, use the Python launcher if `python3` is not available:
+
+```powershell
+py -m pip install -r requirements.txt
 ```
 
 ## Run on a development PC
 
 ```bash
-python -m retro_rocket_lander
+python3 -m retro_rocket_lander
+```
+
+On Windows:
+
+```powershell
+py -m retro_rocket_lander
 ```
 
 Default keyboard controls:
@@ -127,5 +139,11 @@ After changing constants, restart the game.
 The physics tests do not need a display:
 
 ```bash
-python -m unittest
+python3 -m unittest discover -s tests
+```
+
+On Windows:
+
+```powershell
+py -m unittest discover -s tests
 ```
