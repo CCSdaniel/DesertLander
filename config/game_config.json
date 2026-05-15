@@ -1,0 +1,86 @@
+{
+  "display": {
+    "width": 960,
+    "height": 540,
+    "scale": 1,
+    "fullscreen": false,
+    "fps": 60,
+    "sidebar_width_fraction": 0.15
+  },
+  "rocket": {
+    "dry_mass_kg": 1000.0,
+    "height_m": 5.0,
+    "diameter_m": 0.7,
+    "moment_of_inertia_kg_m2": 2000.0,
+    "number_of_engines": 2,
+    "target_altitude_m": 100.0,
+    "fuel_mass_kg": 60.0,
+    "oxidizer_mass_kg": 280.0,
+    "tvc_max_deflection_deg": 7.0,
+    "tvc_max_rate_deg_s": 28.0,
+    "max_thrust_per_engine_n": 7300.0,
+    "min_thrust_per_engine_n": 4550.0,
+    "gravity_m_s2": 9.8,
+    "wind_max_m_s": 20.0,
+    "fuel_burn_time_min_thrust_s": 60.0,
+    "fuel_burn_time_max_thrust_s": 30.0,
+    "aero_side_area_m2": 3.5,
+    "aero_force_coeff": 0.9,
+    "air_density_kg_m3": 1.1,
+    "launchpad_half_width_m": 2.4,
+    "soft_landing_max_vertical_speed_m_s": 3.0,
+    "soft_landing_max_horizontal_speed_m_s": 1.8,
+    "soft_landing_max_tilt_deg": 5.0,
+    "out_of_bounds_altitude_m": -1.0
+  },
+  "input": {
+    "keyboard": {
+      "Select": "return",
+      "ESC": "escape",
+      "Up": "up",
+      "Down": "down",
+      "Left": "left",
+      "Right": "right",
+      "Fire": "space",
+      "Abort": "a"
+    },
+    "joystick": {
+      "Select": {
+        "type": "button",
+        "id": 0
+      },
+      "ESC": {
+        "type": "button",
+        "id": 7
+      },
+      "Up": {
+        "type": "hat",
+        "id": 0,
+        "value": [0, 1]
+      },
+      "Down": {
+        "type": "hat",
+        "id": 0,
+        "value": [0, -1]
+      },
+      "Left": {
+        "type": "hat",
+        "id": 0,
+        "value": [-1, 0]
+      },
+      "Right": {
+        "type": "hat",
+        "id": 0,
+        "value": [1, 0]
+      },
+      "Fire": {
+        "type": "button",
+        "id": 1
+      },
+      "Abort": {
+        "type": "button",
+        "id": 6
+      }
+    }
+  }
+}
